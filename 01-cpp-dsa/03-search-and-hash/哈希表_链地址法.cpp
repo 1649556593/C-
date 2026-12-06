@@ -120,7 +120,7 @@ private:
 	int PrimeIdx_;
 };
 int HashTable::Primes_[PrimeSize_] = { 3,7,23,47,97,251,443,991,1483,42773 };
-#if 0
+#if 1
 int main()
 {
 	HashTable hstable;
